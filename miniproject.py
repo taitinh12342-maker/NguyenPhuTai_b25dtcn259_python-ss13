@@ -56,12 +56,7 @@ mời bạn chọn chức năng: """))
                         f"Tên: {employ['employ_name']} | "
                         f"Lương: {employ['salary']:,} VNĐ"
             )
-        case 3:
-             search= int(input("nhập mã nhân viên bạn muốn tìm:"))
-                found_employ = None
-                for employ in saving_employ:
-                    if employ["employ_id"] == search:
-                        found_employ = employ
-                        break
+    
+                
         case _:
              print("lựa chọn không hợp lệ vui lòng nhập lại")
